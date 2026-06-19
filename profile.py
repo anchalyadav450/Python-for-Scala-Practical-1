@@ -1,0 +1,8 @@
+print("====================================")
+print("          MY PROFILE")
+print("====================================")
+print("Name       : Anchal Yadav")
+print("Course     : B.Sc. Computer Science")
+print("College    : MVLU Jhaveri College")
+print("City       : Mumbai")
+print("====================================")
